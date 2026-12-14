@@ -15,4 +15,4 @@ Manager on the developer's computer.
 **Removing access:** access can be revoked at any time at
 myaccount.google.com/connections.
 
-Contact: YOUR-EMAIL-HERE
+Contact: emsaas412@gmail.com
